@@ -5,16 +5,16 @@ One platform for the storefront, checkout, payments, shipping and growth.
 
 ## What we build
 
-- **Platform**: multi-tenant commerce core covering catalog, orders, checkout, payments, shipping, storefront themes and a visual design studio.
+- **Platform**: catalog, orders, checkout, payments, shipping, storefront themes and a visual design studio, in one place.
 - **Merchant app**: native iOS and Android app for running a store on the move.
-- **Developer surface**: REST API, webhooks and an MCP server, so anything a merchant can do in the dashboard can also be done in code.
+- **Developer surface**: API, webhooks and an MCP server, so anything a merchant can do in the dashboard can also be done in code.
 
-## How we work
+## Principles
 
-- TypeScript end to end. PostgreSQL with row-level security on every tenant table, deny by default.
-- Tenant isolation is enforced in the database, not in the interface.
-- Schema changes are forward-only migrations. Nothing is edited by hand.
-- Changes are reviewed and checked before they reach production.
+- Every merchant's data is isolated by default, and the isolation is enforced at the data layer, not in the interface.
+- Nothing reaches production without review and automated checks.
+- Data changes are versioned and forward-only. Nothing is edited by hand.
+- A buyer should never be sent away or stopped on the way to paying.
 
 ## Contact
 
